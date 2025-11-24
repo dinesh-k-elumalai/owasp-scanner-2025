@@ -1,0 +1,9 @@
+# Core dependencies
+pyyaml>=6.0
+
+# Development dependencies (install with: pip install -e ".[dev]")
+# pytest>=7.0
+# pytest-cov>=4.0
+# black>=23.0
+# flake8>=6.0
+# mypy>=1.0
